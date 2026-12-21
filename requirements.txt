@@ -1,2 +1,5 @@
 python-telegram-bot
-mega.py
+pycryptodome
+tenacity
+requests
+mega.py --no-deps
