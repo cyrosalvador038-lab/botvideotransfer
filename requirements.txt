@@ -1,5 +1,5 @@
 python-telegram-bot
 pycryptodome
-tenacity
+tenacity>=8.4.1
 requests
 mega.py
